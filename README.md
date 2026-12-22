@@ -57,6 +57,6 @@ The bucket name in the saved outputs was replaced with `your-bucket-name`.
 
 - **Data:** Moro, Rita and Cortez (2014), [Bank Marketing](https://doi.org/10.24432/C5K306), UCI Machine Learning Repository, CC BY 4.0.
 - **Starter code:** the course supplied a starter notebook and Streamlit app, which this project builds on. The app is not included here.
-- **Team:** group project, IÉSEG School of Management, 2026: Ansh Arora, [teammates' names].
+- **Team:** group project, IÉSEG School of Management, 2026: Ansh Arora, Khaled Elzaher, Omar Gharbi.
 
-**My part (Ansh Arora):** [what you did: training, deployment, EC2 setup or written answers]
+**My part (Ansh Arora):** trained the XGBoost model on Amazon SageMaker, deployed it as a real-time endpoint and evaluated it on 6,782 unseen clients.
