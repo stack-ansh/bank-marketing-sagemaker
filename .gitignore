@@ -1,0 +1,11 @@
+.aws/
+.env
+*.pem
+*.pkl
+*.csv
+*.db
+*.sqlite*
+*.tar.gz
+.ipynb_checkpoints/
+__pycache__/
+.venv/
